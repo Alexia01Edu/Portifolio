@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title description">
+  <title id="title">CrowdAcadêmico</title>
+  <desc id="description">Miniatura monocromática da plataforma CrowdAcadêmico</desc>
+  <rect width="960" height="620" fill="#fff"/>
+  <rect x="38" y="38" width="884" height="544" fill="#fff" stroke="#171717" stroke-width="6"/>
+  <rect x="38" y="38" width="884" height="82" fill="#171717"/>
+
+  <g transform="translate(74 58)">
+    <circle cx="22" cy="22" r="21" fill="#fff" stroke="#fff" stroke-width="3"/>
+    <path d="M22 7v30M7 22h30" stroke="#171717" stroke-width="5"/>
+  </g>
+  <text x="133" y="92" fill="#fff" font-family="Arial, sans-serif" font-size="34" font-weight="800">CrowdAcadêmico</text>
+  <g fill="#fff" stroke="#fff" stroke-width="2">
+    <rect x="690" y="69" width="54" height="20" rx="10"/>
+    <rect x="754" y="69" width="54" height="20" rx="10"/>
+    <rect x="818" y="69" width="54" height="20" rx="10"/>
+  </g>
+
+  <text x="76" y="172" fill="#171717" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">ESTÚDIO DO PESQUISADOR</text>
+  <text x="76" y="224" fill="#171717" font-family="Arial, sans-serif" font-size="48" font-weight="800">Minhas campanhas</text>
+  <rect x="76" y="250" width="808" height="4" fill="#171717"/>
+
+  <g transform="translate(76 292)">
+    <rect width="250" height="238" fill="#fff" stroke="#171717" stroke-width="5"/>
+    <rect x="18" y="18" width="214" height="120" fill="#171717"/>
+    <rect x="38" y="52" width="174" height="12" fill="#fff"/>
+    <rect x="38" y="76" width="118" height="8" fill="#fff"/>
+    <rect x="18" y="162" width="150" height="14" fill="#171717"/>
+    <rect x="18" y="188" width="214" height="8" fill="#171717"/>
+    <rect x="18" y="208" width="92" height="12" fill="#171717"/>
+  </g>
+
+  <g transform="translate(355 292)">
+    <rect width="250" height="238" fill="#fff" stroke="#171717" stroke-width="5"/>
+    <rect x="18" y="18" width="214" height="120" fill="#e8e8e8" stroke="#171717" stroke-width="3"/>
+    <circle cx="125" cy="78" r="34" fill="#fff" stroke="#171717" stroke-width="5"/>
+    <path d="M125 44v68M91 78h68" stroke="#171717" stroke-width="5"/>
+    <rect x="18" y="162" width="170" height="14" fill="#171717"/>
+    <rect x="18" y="188" width="214" height="8" fill="#171717"/>
+    <rect x="18" y="208" width="112" height="12" fill="#171717"/>
+  </g>
+
+  <g transform="translate(634 292)">
+    <rect width="250" height="238" fill="#171717" stroke="#171717" stroke-width="5"/>
+    <text x="125" y="84" fill="#fff" font-family="Arial, sans-serif" font-size="64" text-anchor="middle">+</text>
+    <text x="125" y="138" fill="#fff" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle">NOVA CAMPANHA</text>
+  </g>
+</svg>
