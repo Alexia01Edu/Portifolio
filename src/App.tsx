@@ -5,7 +5,7 @@ import { skills, projects, videos } from './data'
 import { MangaFrame } from './Manga'
 import { MangaTechBackground } from './MangaTechBackground'
 
-const image = (name: string) => `/images/${name}`
+const image = (name: string) => `${import.meta.env.BASE_URL}images/${name}`
 
 // Falas do balão na introdução. Edite, adicione ou remova linhas à vontade.
 const dialogue = [

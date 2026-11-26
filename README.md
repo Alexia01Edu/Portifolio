@@ -17,6 +17,24 @@ npm run dev
 
 Para gerar a versão de produção: `npm run build`.
 
+## Publicar no GitHub Pages
+
+O deploy é feito automaticamente pelo GitHub Actions quando há um push na branch `main`.
+
+1. No GitHub, abra o repositório e acesse **Settings > Pages**.
+2. Em **Build and deployment > Source**, selecione **GitHub Actions**.
+3. Envie as alterações para a branch `main`:
+
+```bash
+git add .
+git commit -m "Configura publicação no GitHub Pages"
+git push origin main
+```
+
+4. Acompanhe a execução em **Actions**. Quando terminar, o site estará em `https://alexia01edu.github.io/Portifolio/`.
+
+Para testar a versão de produção localmente, execute `npm run build` e depois `npm run preview`.
+
 ## Onde colocar suas imagens
 
 Consulte `public/images/README.md`. Os espaços já estão posicionados e mostram o nome esperado do arquivo. Basta substituir/adicionar a imagem com o mesmo nome.
